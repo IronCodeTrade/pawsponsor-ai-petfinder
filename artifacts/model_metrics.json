@@ -1,0 +1,331 @@
+{
+  "dataset": {
+    "adoption_rows": 14993,
+    "unique_rescuers": 5595,
+    "overall_long_stay_rate": 0.2799,
+    "pawpularity_rows": 9912
+  },
+  "simpsons_paradox": [
+    {
+      "AgeBucket": "0-3m",
+      "Sterilized": 1,
+      "count": 279,
+      "long_stay_rate": 0.3225806451612903
+    },
+    {
+      "AgeBucket": "0-3m",
+      "Sterilized": 2,
+      "count": 6919,
+      "long_stay_rate": 0.15956063014886546
+    },
+    {
+      "AgeBucket": "4-12m",
+      "Sterilized": 1,
+      "count": 1369,
+      "long_stay_rate": 0.4170927684441198
+    },
+    {
+      "AgeBucket": "4-12m",
+      "Sterilized": 2,
+      "count": 2314,
+      "long_stay_rate": 0.337942955920484
+    },
+    {
+      "AgeBucket": "13-36m",
+      "Sterilized": 1,
+      "count": 946,
+      "long_stay_rate": 0.4693446088794926
+    },
+    {
+      "AgeBucket": "13-36m",
+      "Sterilized": 2,
+      "count": 568,
+      "long_stay_rate": 0.3485915492957746
+    },
+    {
+      "AgeBucket": "37m+",
+      "Sterilized": 1,
+      "count": 507,
+      "long_stay_rate": 0.3668639053254438
+    },
+    {
+      "AgeBucket": "37m+",
+      "Sterilized": 2,
+      "count": 276,
+      "long_stay_rate": 0.2608695652173913
+    }
+  ],
+  "leakage_check": {
+    "naive_stratified_kfold_roc_auc": 0.7929,
+    "group_kfold_rescuer_roc_auc": 0.7513,
+    "leakage_inflation": 0.0416
+  },
+  "ablation_group_kfold": [
+    {
+      "model": "Dummy Prior Baseline",
+      "roc_auc": 0.4623,
+      "pr_auc": 0.2638,
+      "brier": 0.202,
+      "log_loss": 0.5941,
+      "ece": 0.0,
+      "top20_lift": {
+        "top_frac": 0.2,
+        "base_rate": 0.2799,
+        "top_k_precision": 0.2521,
+        "lift": 0.901,
+        "recall_at_k": 0.1801
+      }
+    },
+    {
+      "model": "Text-Only (TF-IDF + LogReg)",
+      "roc_auc": 0.6263,
+      "pr_auc": 0.3696,
+      "brier": 0.1959,
+      "log_loss": 0.5777,
+      "ece": 0.0297,
+      "top20_lift": {
+        "top_frac": 0.2,
+        "base_rate": 0.2799,
+        "top_k_precision": 0.3991,
+        "lift": 1.426,
+        "recall_at_k": 0.2852
+      }
+    },
+    {
+      "model": "Tabular-Only (LogReg)",
+      "roc_auc": 0.735,
+      "pr_auc": 0.5196,
+      "brier": 0.1723,
+      "log_loss": 0.5209,
+      "ece": 0.0109,
+      "top20_lift": {
+        "top_frac": 0.2,
+        "base_rate": 0.2799,
+        "top_k_precision": 0.5695,
+        "lift": 2.035,
+        "recall_at_k": 0.407
+      }
+    },
+    {
+      "model": "Tabular-Only (HistGBM)",
+      "roc_auc": 0.7457,
+      "pr_auc": 0.5311,
+      "brier": 0.1698,
+      "log_loss": 0.5131,
+      "ece": 0.0113,
+      "top20_lift": {
+        "top_frac": 0.2,
+        "base_rate": 0.2799,
+        "top_k_precision": 0.5732,
+        "lift": 2.048,
+        "recall_at_k": 0.4096
+      }
+    },
+    {
+      "model": "PawSponsor Ensemble (Raw)",
+      "roc_auc": 0.7513,
+      "pr_auc": 0.5392,
+      "brier": 0.1684,
+      "log_loss": 0.5089,
+      "ece": 0.0068,
+      "top20_lift": {
+        "top_frac": 0.2,
+        "base_rate": 0.2799,
+        "top_k_precision": 0.5762,
+        "lift": 2.058,
+        "recall_at_k": 0.4117
+      }
+    },
+    {
+      "model": "PawSponsor Ensemble (Calibrated)",
+      "roc_auc": 0.7456,
+      "pr_auc": 0.5279,
+      "brier": 0.1694,
+      "log_loss": 0.5118,
+      "ece": 0.0076,
+      "top20_lift": {
+        "top_frac": 0.2,
+        "base_rate": 0.2799,
+        "top_k_precision": 0.5735,
+        "lift": 2.049,
+        "recall_at_k": 0.4098
+      }
+    }
+  ],
+  "multiclass_adoption_speed": {
+    "quadratic_weighted_kappa": 0.3134,
+    "log_loss": 1.3945,
+    "expected_days_mae": 36.68
+  },
+  "subgroup_error_analysis": {
+    "Species": [
+      {
+        "group": "Dog",
+        "n": 8132,
+        "actual_long_stay_rate": 0.2969,
+        "mean_pred_prob": 0.2996,
+        "roc_auc": 0.749,
+        "brier": 0.1732
+      },
+      {
+        "group": "Cat",
+        "n": 6861,
+        "actual_long_stay_rate": 0.2599,
+        "mean_pred_prob": 0.2569,
+        "roc_auc": 0.7391,
+        "brier": 0.1649
+      }
+    ],
+    "Health": [
+      {
+        "group": "Healthy",
+        "n": 14478,
+        "actual_long_stay_rate": 0.2771,
+        "mean_pred_prob": 0.2782,
+        "roc_auc": 0.7454,
+        "brier": 0.1684
+      },
+      {
+        "group": "Injured (Minor/Serious)",
+        "n": 515,
+        "actual_long_stay_rate": 0.3592,
+        "mean_pred_prob": 0.3327,
+        "roc_auc": 0.735,
+        "brier": 0.1982
+      }
+    ],
+    "Region": [
+      {
+        "group": "Klang Valley (Selangor/KL)",
+        "n": 12559,
+        "actual_long_stay_rate": 0.2663,
+        "mean_pred_prob": 0.2677,
+        "roc_auc": 0.7479,
+        "brier": 0.1641
+      },
+      {
+        "group": "Regional Malaysia",
+        "n": 2434,
+        "actual_long_stay_rate": 0.3505,
+        "mean_pred_prob": 0.3442,
+        "roc_auc": 0.7182,
+        "brier": 0.1971
+      }
+    ],
+    "AgeGroup": [
+      {
+        "group": "<=3m (Baby)",
+        "n": 7952,
+        "actual_long_stay_rate": 0.1846,
+        "mean_pred_prob": 0.1904,
+        "roc_auc": 0.7007,
+        "brier": 0.1372
+      },
+      {
+        "group": "4-12m (Young)",
+        "n": 4259,
+        "actual_long_stay_rate": 0.3808,
+        "mean_pred_prob": 0.3753,
+        "roc_auc": 0.6954,
+        "brier": 0.2095
+      },
+      {
+        "group": ">12m (Adult/Senior)",
+        "n": 2782,
+        "actual_long_stay_rate": 0.3979,
+        "mean_pred_prob": 0.3905,
+        "roc_auc": 0.7391,
+        "brier": 0.2003
+      }
+    ],
+    "Photos": [
+      {
+        "group": "0-1 Photos",
+        "n": 3416,
+        "actual_long_stay_rate": 0.358,
+        "mean_pred_prob": 0.3547,
+        "roc_auc": 0.7321,
+        "brier": 0.1937
+      },
+      {
+        "group": "2-4 Photos",
+        "n": 6910,
+        "actual_long_stay_rate": 0.2841,
+        "mean_pred_prob": 0.2854,
+        "roc_auc": 0.7325,
+        "brier": 0.1742
+      },
+      {
+        "group": "5+ Photos",
+        "n": 4667,
+        "actual_long_stay_rate": 0.2166,
+        "mean_pred_prob": 0.2176,
+        "roc_auc": 0.7508,
+        "brier": 0.1446
+      }
+    ]
+  },
+  "pawpularity_experiment": {
+    "n_records": 9912,
+    "mean_baseline_rmse": 20.5919,
+    "ridge_12flags_rmse": 20.5906,
+    "hgb_12flags_rmse": 20.628,
+    "strongest_negative_correlate": {
+      "feature": "Blur",
+      "pearson_r": -0.0235
+    },
+    "conclusion": "Metadata-only Pawpularity flags yield negligible RMSE gain (<0.03 points on 0-100 scale) without expensive vision backbones. We document this honestly and use zero-cost local CPU photo quality checks (sharpness/exposure/framing) instead of costly GPU/VLM APIs."
+  },
+  "inference_benchmark": {
+    "model_size_mb": 2.32,
+    "avg_cpu_latency_ms": 30.45,
+    "paid_llm_api_cost_usd": 0.0
+  },
+  "unit_economics_per_1000_mau": {
+    "conservative": {
+      "monthly_active_users": 1000,
+      "estimated_monthly_donors": 30.0,
+      "gross_donor_myr": 1050.0,
+      "sponsor_match_myr": 105.0,
+      "total_raised_myr": 1155.0,
+      "total_raised_usd": 259.88,
+      "monthly_hosting_usd": 6.0,
+      "monthly_inference_usd": 0.016,
+      "total_tech_cost_usd": 6.02,
+      "gateway_fee_usd": 7.09,
+      "net_to_animals_usd": 246.77,
+      "tech_cost_pct_of_raised": 2.315,
+      "fundraising_roi_multiple": 43.2
+    },
+    "base": {
+      "monthly_active_users": 1000,
+      "estimated_monthly_donors": 60.0,
+      "gross_donor_myr": 2700.0,
+      "sponsor_match_myr": 675.0,
+      "total_raised_myr": 3375.0,
+      "total_raised_usd": 759.38,
+      "monthly_hosting_usd": 6.0,
+      "monthly_inference_usd": 0.016,
+      "total_tech_cost_usd": 6.02,
+      "gateway_fee_usd": 18.23,
+      "net_to_animals_usd": 735.13,
+      "tech_cost_pct_of_raised": 0.792,
+      "fundraising_roi_multiple": 126.2
+    },
+    "optimistic": {
+      "monthly_active_users": 1000,
+      "estimated_monthly_donors": 100.0,
+      "gross_donor_myr": 6000.0,
+      "sponsor_match_myr": 2100.0,
+      "total_raised_myr": 8100.0,
+      "total_raised_usd": 1822.5,
+      "monthly_hosting_usd": 6.0,
+      "monthly_inference_usd": 0.016,
+      "total_tech_cost_usd": 6.02,
+      "gateway_fee_usd": 40.5,
+      "net_to_animals_usd": 1775.98,
+      "tech_cost_pct_of_raised": 0.33,
+      "fundraising_roi_multiple": 302.9
+    }
+  }
+}

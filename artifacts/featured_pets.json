@@ -1,0 +1,797 @@
+[
+  {
+    "PetID": "745fd19b8",
+    "Name": "Pooja",
+    "Type": 1,
+    "SpeciesLabel": "Dog",
+    "Age": 24,
+    "Breed1": 307,
+    "BreedName": "Mixed Breed",
+    "Gender": 2,
+    "MaturitySize": 2,
+    "Vaccinated": 1,
+    "Dewormed": 1,
+    "Sterilized": 1,
+    "Health": 2,
+    "Quantity": 1,
+    "Fee": 0,
+    "State": 41324,
+    "StateName": "Melaka",
+    "PhotoAmt": 3,
+    "Description": "Pooja was founded in a horrible state. She was a friendly dog and used to hang around a taman but, one day she was discovered with a broken hind leg. Someone has lured her with some food and beat her up, broke her leg. She was brought to a vet by my husband to get treatment. Pooja is now a disabled dog. She is in a temporary foster home. Pooja is looking for",
+    "care_plan": {
+      "urgency_score": 78.2,
+      "urgency_tier": "CRITICAL",
+      "p_long_stay_100d": 0.9524,
+      "expected_shelter_days": 103.4,
+      "daily_food_myr": 5.5,
+      "recommended_goal_myr": 323,
+      "recommended_goal_usd": 72.67,
+      "sponsor_match_eligible": true,
+      "packs": [
+        {
+          "pack_id": "vet_minor",
+          "title": "Vet Checkup & Injury Care Pack",
+          "category": "medical",
+          "amount_myr": 120,
+          "amount_usd": 27.0,
+          "rationale": "Pet listed with Minor Injury (Health=2); 35.6% historical >100d stay rate.",
+          "priority": "critical"
+        },
+        {
+          "pack_id": "food_7d",
+          "title": "7-Day Nutritious Meals Pack",
+          "category": "food",
+          "amount_myr": 38,
+          "amount_usd": 8.55,
+          "rationale": "Covers 7 days of daily feeding (~RM 5.5/day for 1 dog).",
+          "priority": "standard"
+        },
+        {
+          "pack_id": "food_horizon",
+          "title": "30-Day Long-Stay Care Guardian",
+          "category": "food",
+          "amount_myr": 165,
+          "amount_usd": 37.12,
+          "rationale": "ML model estimates 95.2% risk of >100-day stay (~103 expected days).",
+          "priority": "high"
+        }
+      ],
+      "payout_split": {
+        "shelter_or_rescuer_pct": 92.0,
+        "petfinder_platform_sustainability_pct": 5.0,
+        "payment_gateway_fee_pct": 3.0,
+        "mode": "SANDBOX_SIMULATED"
+      }
+    },
+    "raised_myr": 48
+  },
+  {
+    "PetID": "584ba2890",
+    "Name": "Lanky",
+    "Type": 1,
+    "SpeciesLabel": "Dog",
+    "Age": 12,
+    "Breed1": 307,
+    "BreedName": "Mixed Breed",
+    "Gender": 2,
+    "MaturitySize": 3,
+    "Vaccinated": 1,
+    "Dewormed": 1,
+    "Sterilized": 1,
+    "Health": 2,
+    "Quantity": 1,
+    "Fee": 100,
+    "State": 41332,
+    "StateName": "Negeri Sembilan",
+    "PhotoAmt": 2,
+    "Description": "Lanky, who was a starving & skinny but tall female dog is rescued by an independent rescuer, Ms Grace Bong. Probably only around 1 year old, she is very friendly, gentle & quiet. She will be spayed/neutered before being handed over to the adopter.",
+    "care_plan": {
+      "urgency_score": 78.2,
+      "urgency_tier": "CRITICAL",
+      "p_long_stay_100d": 0.9524,
+      "expected_shelter_days": 109.3,
+      "daily_food_myr": 7.5,
+      "recommended_goal_myr": 397,
+      "recommended_goal_usd": 89.33,
+      "sponsor_match_eligible": true,
+      "packs": [
+        {
+          "pack_id": "vet_minor",
+          "title": "Vet Checkup & Injury Care Pack",
+          "category": "medical",
+          "amount_myr": 120,
+          "amount_usd": 27.0,
+          "rationale": "Pet listed with Minor Injury (Health=2); 35.6% historical >100d stay rate.",
+          "priority": "critical"
+        },
+        {
+          "pack_id": "food_7d",
+          "title": "7-Day Nutritious Meals Pack",
+          "category": "food",
+          "amount_myr": 52,
+          "amount_usd": 11.7,
+          "rationale": "Covers 7 days of daily feeding (~RM 7.5/day for 1 dog).",
+          "priority": "standard"
+        },
+        {
+          "pack_id": "food_horizon",
+          "title": "30-Day Long-Stay Care Guardian",
+          "category": "food",
+          "amount_myr": 225,
+          "amount_usd": 50.62,
+          "rationale": "ML model estimates 95.2% risk of >100-day stay (~109 expected days).",
+          "priority": "high"
+        }
+      ],
+      "payout_split": {
+        "shelter_or_rescuer_pct": 92.0,
+        "petfinder_platform_sustainability_pct": 5.0,
+        "payment_gateway_fee_pct": 3.0,
+        "mode": "SANDBOX_SIMULATED"
+      }
+    },
+    "raised_myr": 129
+  },
+  {
+    "PetID": "e9eeadf82",
+    "Name": "Flash",
+    "Type": 1,
+    "SpeciesLabel": "Dog",
+    "Age": 24,
+    "Breed1": 307,
+    "BreedName": "Mixed Breed",
+    "Gender": 2,
+    "MaturitySize": 2,
+    "Vaccinated": 1,
+    "Dewormed": 1,
+    "Sterilized": 1,
+    "Health": 2,
+    "Quantity": 1,
+    "Fee": 20,
+    "State": 41326,
+    "StateName": "Selangor",
+    "PhotoAmt": 2,
+    "Description": "Met with an accident and fractured 1 leg. She has healed completely long time ago but this limb is dysfunctional. Looking for a forever loving home.",
+    "care_plan": {
+      "urgency_score": 75.1,
+      "urgency_tier": "CRITICAL",
+      "p_long_stay_100d": 0.9048,
+      "expected_shelter_days": 101.2,
+      "daily_food_myr": 5.5,
+      "recommended_goal_myr": 323,
+      "recommended_goal_usd": 72.67,
+      "sponsor_match_eligible": true,
+      "packs": [
+        {
+          "pack_id": "vet_minor",
+          "title": "Vet Checkup & Injury Care Pack",
+          "category": "medical",
+          "amount_myr": 120,
+          "amount_usd": 27.0,
+          "rationale": "Pet listed with Minor Injury (Health=2); 35.6% historical >100d stay rate.",
+          "priority": "critical"
+        },
+        {
+          "pack_id": "food_7d",
+          "title": "7-Day Nutritious Meals Pack",
+          "category": "food",
+          "amount_myr": 38,
+          "amount_usd": 8.55,
+          "rationale": "Covers 7 days of daily feeding (~RM 5.5/day for 1 dog).",
+          "priority": "standard"
+        },
+        {
+          "pack_id": "food_horizon",
+          "title": "30-Day Long-Stay Care Guardian",
+          "category": "food",
+          "amount_myr": 165,
+          "amount_usd": 37.12,
+          "rationale": "ML model estimates 90.5% risk of >100-day stay (~101 expected days).",
+          "priority": "high"
+        }
+      ],
+      "payout_split": {
+        "shelter_or_rescuer_pct": 92.0,
+        "petfinder_platform_sustainability_pct": 5.0,
+        "payment_gateway_fee_pct": 3.0,
+        "mode": "SANDBOX_SIMULATED"
+      }
+    },
+    "raised_myr": 162
+  },
+  {
+    "PetID": "97b9ee40b",
+    "Name": "Nikki (temporary Name)",
+    "Type": 1,
+    "SpeciesLabel": "Dog",
+    "Age": 12,
+    "Breed1": 307,
+    "BreedName": "Mixed Breed",
+    "Gender": 2,
+    "MaturitySize": 2,
+    "Vaccinated": 3,
+    "Dewormed": 3,
+    "Sterilized": 3,
+    "Health": 2,
+    "Quantity": 1,
+    "Fee": 0,
+    "State": 41332,
+    "StateName": "Negeri Sembilan",
+    "PhotoAmt": 3,
+    "Description": "We are students from INTI IU Nilai and we found this dog which had been abundant by her previous owner. We are looking for the one who is willing to give her a home. She is very kind and quite. Please contact me ASAP as the shelters are not accepting her.",
+    "care_plan": {
+      "urgency_score": 76.0,
+      "urgency_tier": "CRITICAL",
+      "p_long_stay_100d": 0.7647,
+      "expected_shelter_days": 93.2,
+      "daily_food_myr": 5.5,
+      "recommended_goal_myr": 538,
+      "recommended_goal_usd": 121.05,
+      "sponsor_match_eligible": true,
+      "packs": [
+        {
+          "pack_id": "vet_minor",
+          "title": "Vet Checkup & Injury Care Pack",
+          "category": "medical",
+          "amount_myr": 120,
+          "amount_usd": 27.0,
+          "rationale": "Pet listed with Minor Injury (Health=2); 35.6% historical >100d stay rate.",
+          "priority": "critical"
+        },
+        {
+          "pack_id": "vaccine",
+          "title": "Core Vaccination Shield",
+          "category": "preventive",
+          "amount_myr": 45,
+          "amount_usd": 10.12,
+          "rationale": "Unvaccinated or status unknown; boosts shelter safety and adopter confidence.",
+          "priority": "high"
+        },
+        {
+          "pack_id": "deworm",
+          "title": "Deworming & Parasite Care",
+          "category": "preventive",
+          "amount_myr": 20,
+          "amount_usd": 4.5,
+          "rationale": "Low-ticket RM 20 impulse pack ideal for first-time micro-sponsors.",
+          "priority": "standard"
+        },
+        {
+          "pack_id": "sterilize",
+          "title": "Subsidized Spay / Neuter Milestone",
+          "category": "preventive",
+          "amount_myr": 150,
+          "amount_usd": 33.75,
+          "rationale": "NGO-subsidized sterilization prevents future stray overpopulation.",
+          "priority": "high"
+        },
+        {
+          "pack_id": "food_7d",
+          "title": "7-Day Nutritious Meals Pack",
+          "category": "food",
+          "amount_myr": 38,
+          "amount_usd": 8.55,
+          "rationale": "Covers 7 days of daily feeding (~RM 5.5/day for 1 dog).",
+          "priority": "standard"
+        },
+        {
+          "pack_id": "food_horizon",
+          "title": "30-Day Long-Stay Care Guardian",
+          "category": "food",
+          "amount_myr": 165,
+          "amount_usd": 37.12,
+          "rationale": "ML model estimates 76.5% risk of >100-day stay (~93 expected days).",
+          "priority": "high"
+        }
+      ],
+      "payout_split": {
+        "shelter_or_rescuer_pct": 92.0,
+        "petfinder_platform_sustainability_pct": 5.0,
+        "payment_gateway_fee_pct": 3.0,
+        "mode": "SANDBOX_SIMULATED"
+      }
+    },
+    "raised_myr": 81
+  },
+  {
+    "PetID": "9dfee7db3",
+    "Name": "Bintang",
+    "Type": 1,
+    "SpeciesLabel": "Dog",
+    "Age": 108,
+    "Breed1": 307,
+    "BreedName": "Mixed Breed",
+    "Gender": 1,
+    "MaturitySize": 2,
+    "Vaccinated": 1,
+    "Dewormed": 1,
+    "Sterilized": 1,
+    "Health": 1,
+    "Quantity": 1,
+    "Fee": 0,
+    "State": 41324,
+    "StateName": "Melaka",
+    "PhotoAmt": 4,
+    "Description": "I am a dog who loves to have people around me. If you stroke me, I will ask for more. I am a good guard dog and knows simple commands such as 'sit' and 'paw'. I have regular body checkups so my health is not a problem. Please don't give me bones as I tend to eat fast and can choke on them. Thank you for giving me a home. I will love you.",
+    "care_plan": {
+      "urgency_score": 64.3,
+      "urgency_tier": "CRITICAL",
+      "p_long_stay_100d": 0.99,
+      "expected_shelter_days": 103.8,
+      "daily_food_myr": 5.5,
+      "recommended_goal_myr": 203,
+      "recommended_goal_usd": 45.68,
+      "sponsor_match_eligible": true,
+      "packs": [
+        {
+          "pack_id": "food_7d",
+          "title": "7-Day Nutritious Meals Pack",
+          "category": "food",
+          "amount_myr": 38,
+          "amount_usd": 8.55,
+          "rationale": "Covers 7 days of daily feeding (~RM 5.5/day for 1 dog).",
+          "priority": "standard"
+        },
+        {
+          "pack_id": "food_horizon",
+          "title": "30-Day Long-Stay Care Guardian",
+          "category": "food",
+          "amount_myr": 165,
+          "amount_usd": 37.12,
+          "rationale": "ML model estimates 99.0% risk of >100-day stay (~104 expected days).",
+          "priority": "high"
+        }
+      ],
+      "payout_split": {
+        "shelter_or_rescuer_pct": 92.0,
+        "petfinder_platform_sustainability_pct": 5.0,
+        "payment_gateway_fee_pct": 3.0,
+        "mode": "SANDBOX_SIMULATED"
+      }
+    },
+    "raised_myr": 66
+  },
+  {
+    "PetID": "d8603dd80",
+    "Name": "Wongwong",
+    "Type": 1,
+    "SpeciesLabel": "Dog",
+    "Age": 12,
+    "Breed1": 307,
+    "BreedName": "Mixed Breed",
+    "Gender": 2,
+    "MaturitySize": 2,
+    "Vaccinated": 1,
+    "Dewormed": 1,
+    "Sterilized": 1,
+    "Health": 1,
+    "Quantity": 1,
+    "Fee": 100,
+    "State": 41332,
+    "StateName": "Negeri Sembilan",
+    "PhotoAmt": 2,
+    "Description": "Wongwong is a 1-year old female dog rescued by Ms Grace Bong. She is very tame, friendly & quiet. Wongwong is for adoption in Seremban & can consider Klang Valley if transport can be arranged. Those interested please whatsapp or msg Ms Grace Bong tel no:",
+    "care_plan": {
+      "urgency_score": 61.9,
+      "urgency_tier": "CRITICAL",
+      "p_long_stay_100d": 0.9524,
+      "expected_shelter_days": 100.7,
+      "daily_food_myr": 5.5,
+      "recommended_goal_myr": 203,
+      "recommended_goal_usd": 45.68,
+      "sponsor_match_eligible": true,
+      "packs": [
+        {
+          "pack_id": "food_7d",
+          "title": "7-Day Nutritious Meals Pack",
+          "category": "food",
+          "amount_myr": 38,
+          "amount_usd": 8.55,
+          "rationale": "Covers 7 days of daily feeding (~RM 5.5/day for 1 dog).",
+          "priority": "standard"
+        },
+        {
+          "pack_id": "food_horizon",
+          "title": "30-Day Long-Stay Care Guardian",
+          "category": "food",
+          "amount_myr": 165,
+          "amount_usd": 37.12,
+          "rationale": "ML model estimates 95.2% risk of >100-day stay (~101 expected days).",
+          "priority": "high"
+        }
+      ],
+      "payout_split": {
+        "shelter_or_rescuer_pct": 92.0,
+        "petfinder_platform_sustainability_pct": 5.0,
+        "payment_gateway_fee_pct": 3.0,
+        "mode": "SANDBOX_SIMULATED"
+      }
+    },
+    "raised_myr": 102
+  },
+  {
+    "PetID": "6cfd5f1b5",
+    "Name": "Isabella",
+    "Type": 1,
+    "SpeciesLabel": "Dog",
+    "Age": 34,
+    "Breed1": 307,
+    "BreedName": "Mixed Breed",
+    "Gender": 2,
+    "MaturitySize": 2,
+    "Vaccinated": 1,
+    "Dewormed": 1,
+    "Sterilized": 1,
+    "Health": 1,
+    "Quantity": 1,
+    "Fee": 100,
+    "State": 41326,
+    "StateName": "Selangor",
+    "PhotoAmt": 4,
+    "Description": "\u806a\u660e\uff0c\u53cb\u597d\uff0c\u8b66\u60d5\u6027\u9ad8\uff0c\u9002\u5408\u966a\u4f34\u8001\u4eba\u5bb6\u4e0e\u5c0f\u5b69\u3002 Smart, friendly, vigilant, suitable accompany elderly and children.",
+    "care_plan": {
+      "urgency_score": 61.9,
+      "urgency_tier": "CRITICAL",
+      "p_long_stay_100d": 0.9524,
+      "expected_shelter_days": 110.4,
+      "daily_food_myr": 5.5,
+      "recommended_goal_myr": 203,
+      "recommended_goal_usd": 45.68,
+      "sponsor_match_eligible": true,
+      "packs": [
+        {
+          "pack_id": "food_7d",
+          "title": "7-Day Nutritious Meals Pack",
+          "category": "food",
+          "amount_myr": 38,
+          "amount_usd": 8.55,
+          "rationale": "Covers 7 days of daily feeding (~RM 5.5/day for 1 dog).",
+          "priority": "standard"
+        },
+        {
+          "pack_id": "food_horizon",
+          "title": "30-Day Long-Stay Care Guardian",
+          "category": "food",
+          "amount_myr": 165,
+          "amount_usd": 37.12,
+          "rationale": "ML model estimates 95.2% risk of >100-day stay (~110 expected days).",
+          "priority": "high"
+        }
+      ],
+      "payout_split": {
+        "shelter_or_rescuer_pct": 92.0,
+        "petfinder_platform_sustainability_pct": 5.0,
+        "payment_gateway_fee_pct": 3.0,
+        "mode": "SANDBOX_SIMULATED"
+      }
+    },
+    "raised_myr": 30
+  },
+  {
+    "PetID": "895d8c870",
+    "Name": "Coco",
+    "Type": 1,
+    "SpeciesLabel": "Dog",
+    "Age": 48,
+    "Breed1": 307,
+    "BreedName": "Mixed Breed",
+    "Gender": 2,
+    "MaturitySize": 2,
+    "Vaccinated": 1,
+    "Dewormed": 1,
+    "Sterilized": 1,
+    "Health": 1,
+    "Quantity": 1,
+    "Fee": 0,
+    "State": 41324,
+    "StateName": "Melaka",
+    "PhotoAmt": 4,
+    "Description": "I am a very playful and active dog. I can run really fast and I am alert towards strangers. However I don't welcome cats or small animals in my compound. I know commands such as 'sit', 'stay', 'down' and 'paw'. I need an owner who is firm and has experience with dogs. I am full of energy so I will be happy if I have a place to run around. Thank you for givin",
+    "care_plan": {
+      "urgency_score": 58.8,
+      "urgency_tier": "CRITICAL",
+      "p_long_stay_100d": 0.9048,
+      "expected_shelter_days": 96.9,
+      "daily_food_myr": 5.5,
+      "recommended_goal_myr": 203,
+      "recommended_goal_usd": 45.68,
+      "sponsor_match_eligible": true,
+      "packs": [
+        {
+          "pack_id": "food_7d",
+          "title": "7-Day Nutritious Meals Pack",
+          "category": "food",
+          "amount_myr": 38,
+          "amount_usd": 8.55,
+          "rationale": "Covers 7 days of daily feeding (~RM 5.5/day for 1 dog).",
+          "priority": "standard"
+        },
+        {
+          "pack_id": "food_horizon",
+          "title": "30-Day Long-Stay Care Guardian",
+          "category": "food",
+          "amount_myr": 165,
+          "amount_usd": 37.12,
+          "rationale": "ML model estimates 90.5% risk of >100-day stay (~97 expected days).",
+          "priority": "high"
+        }
+      ],
+      "payout_split": {
+        "shelter_or_rescuer_pct": 92.0,
+        "petfinder_platform_sustainability_pct": 5.0,
+        "payment_gateway_fee_pct": 3.0,
+        "mode": "SANDBOX_SIMULATED"
+      }
+    },
+    "raised_myr": 66
+  },
+  {
+    "PetID": "5eacd0a22",
+    "Name": "Sassy",
+    "Type": 2,
+    "SpeciesLabel": "Cat",
+    "Age": 17,
+    "Breed1": 266,
+    "BreedName": "Domestic Short Hair",
+    "Gender": 2,
+    "MaturitySize": 2,
+    "Vaccinated": 1,
+    "Dewormed": 1,
+    "Sterilized": 1,
+    "Health": 1,
+    "Quantity": 1,
+    "Fee": 100,
+    "State": 41401,
+    "StateName": "Kuala Lumpur",
+    "PhotoAmt": 5,
+    "Description": "She is a friendly and manja cat...very playful and like to mingle around with human...",
+    "care_plan": {
+      "urgency_score": 52.0,
+      "urgency_tier": "HIGH",
+      "p_long_stay_100d": 0.8,
+      "expected_shelter_days": 101.2,
+      "daily_food_myr": 4.0,
+      "recommended_goal_myr": 148,
+      "recommended_goal_usd": 33.3,
+      "sponsor_match_eligible": true,
+      "packs": [
+        {
+          "pack_id": "food_7d",
+          "title": "7-Day Nutritious Meals Pack",
+          "category": "food",
+          "amount_myr": 28,
+          "amount_usd": 6.3,
+          "rationale": "Covers 7 days of daily feeding (~RM 4.0/day for 1 cat).",
+          "priority": "standard"
+        },
+        {
+          "pack_id": "food_horizon",
+          "title": "30-Day Long-Stay Care Guardian",
+          "category": "food",
+          "amount_myr": 120,
+          "amount_usd": 27.0,
+          "rationale": "ML model estimates 80.0% risk of >100-day stay (~101 expected days).",
+          "priority": "high"
+        }
+      ],
+      "payout_split": {
+        "shelter_or_rescuer_pct": 92.0,
+        "petfinder_platform_sustainability_pct": 5.0,
+        "payment_gateway_fee_pct": 3.0,
+        "mode": "SANDBOX_SIMULATED"
+      }
+    },
+    "raised_myr": 74
+  },
+  {
+    "PetID": "d653ae654",
+    "Name": "Cocoa, Beau And Nuggy.",
+    "Type": 2,
+    "SpeciesLabel": "Cat",
+    "Age": 60,
+    "Breed1": 299,
+    "BreedName": "Tabby",
+    "Gender": 3,
+    "MaturitySize": 2,
+    "Vaccinated": 1,
+    "Dewormed": 1,
+    "Sterilized": 1,
+    "Health": 1,
+    "Quantity": 3,
+    "Fee": 30,
+    "State": 41401,
+    "StateName": "Kuala Lumpur",
+    "PhotoAmt": 3,
+    "Description": "They are the loveliest bunch of babies. Very, very affectionate, love to be around people (even more so when exclusively just one of them!) and are not aggressive at all.",
+    "care_plan": {
+      "urgency_score": 47.4,
+      "urgency_tier": "HIGH",
+      "p_long_stay_100d": 0.7294,
+      "expected_shelter_days": 91.1,
+      "daily_food_myr": 12.0,
+      "recommended_goal_myr": 444,
+      "recommended_goal_usd": 99.9,
+      "sponsor_match_eligible": true,
+      "packs": [
+        {
+          "pack_id": "food_7d",
+          "title": "7-Day Nutritious Meals Pack",
+          "category": "food",
+          "amount_myr": 84,
+          "amount_usd": 18.9,
+          "rationale": "Covers 7 days of daily feeding (~RM 12.0/day for 3 cats).",
+          "priority": "standard"
+        },
+        {
+          "pack_id": "food_horizon",
+          "title": "30-Day Long-Stay Care Guardian",
+          "category": "food",
+          "amount_myr": 360,
+          "amount_usd": 81.0,
+          "rationale": "ML model estimates 72.9% risk of >100-day stay (~91 expected days).",
+          "priority": "high"
+        }
+      ],
+      "payout_split": {
+        "shelter_or_rescuer_pct": 92.0,
+        "petfinder_platform_sustainability_pct": 5.0,
+        "payment_gateway_fee_pct": 3.0,
+        "mode": "SANDBOX_SIMULATED"
+      }
+    },
+    "raised_myr": 67
+  },
+  {
+    "PetID": "23f45d56f",
+    "Name": "No Name",
+    "Type": 2,
+    "SpeciesLabel": "Cat",
+    "Age": 10,
+    "Breed1": 266,
+    "BreedName": "Domestic Short Hair",
+    "Gender": 3,
+    "MaturitySize": 1,
+    "Vaccinated": 2,
+    "Dewormed": 2,
+    "Sterilized": 1,
+    "Health": 1,
+    "Quantity": 7,
+    "Fee": 0,
+    "State": 41415,
+    "StateName": "Labuan",
+    "PhotoAmt": 3,
+    "Description": "the mama cat always produce more kittens, i had enough cats in the house. so would like to give for free",
+    "care_plan": {
+      "urgency_score": 54.1,
+      "urgency_tier": "HIGH",
+      "p_long_stay_100d": 0.7294,
+      "expected_shelter_days": 103.9,
+      "daily_food_myr": 24.5,
+      "recommended_goal_myr": 1102,
+      "recommended_goal_usd": 247.95,
+      "sponsor_match_eligible": true,
+      "packs": [
+        {
+          "pack_id": "vaccine",
+          "title": "Core Vaccination Shield",
+          "category": "preventive",
+          "amount_myr": 135,
+          "amount_usd": 30.38,
+          "rationale": "Unvaccinated or status unknown; boosts shelter safety and adopter confidence.",
+          "priority": "high"
+        },
+        {
+          "pack_id": "deworm",
+          "title": "Deworming & Parasite Care",
+          "category": "preventive",
+          "amount_myr": 60,
+          "amount_usd": 13.5,
+          "rationale": "Low-ticket RM 20 impulse pack ideal for first-time micro-sponsors.",
+          "priority": "standard"
+        },
+        {
+          "pack_id": "food_7d",
+          "title": "7-Day Nutritious Meals Pack",
+          "category": "food",
+          "amount_myr": 172,
+          "amount_usd": 38.7,
+          "rationale": "Covers 7 days of daily feeding (~RM 24.5/day for 7 cats).",
+          "priority": "standard"
+        },
+        {
+          "pack_id": "food_horizon",
+          "title": "30-Day Long-Stay Care Guardian",
+          "category": "food",
+          "amount_myr": 735,
+          "amount_usd": 165.38,
+          "rationale": "ML model estimates 72.9% risk of >100-day stay (~104 expected days).",
+          "priority": "high"
+        }
+      ],
+      "payout_split": {
+        "shelter_or_rescuer_pct": 92.0,
+        "petfinder_platform_sustainability_pct": 5.0,
+        "payment_gateway_fee_pct": 3.0,
+        "mode": "SANDBOX_SIMULATED"
+      }
+    },
+    "raised_myr": 358
+  },
+  {
+    "PetID": "84f065b56",
+    "Name": "Ani & Ana",
+    "Type": 2,
+    "SpeciesLabel": "Cat",
+    "Age": 24,
+    "Breed1": 266,
+    "BreedName": "Domestic Short Hair",
+    "Gender": 2,
+    "MaturitySize": 2,
+    "Vaccinated": 2,
+    "Dewormed": 3,
+    "Sterilized": 1,
+    "Health": 1,
+    "Quantity": 2,
+    "Fee": 0,
+    "State": 41401,
+    "StateName": "Kuala Lumpur",
+    "PhotoAmt": 3,
+    "Description": "Ani and Ana was rescued and housed in a Shelter home for women for 2 years, where they provide good company and therapy. Now that the shelter home is closing down, we hope to find a good home for them.",
+    "care_plan": {
+      "urgency_score": 53.3,
+      "urgency_tier": "HIGH",
+      "p_long_stay_100d": 0.7179,
+      "expected_shelter_days": 101.1,
+      "daily_food_myr": 8.0,
+      "recommended_goal_myr": 426,
+      "recommended_goal_usd": 95.85,
+      "sponsor_match_eligible": true,
+      "packs": [
+        {
+          "pack_id": "vaccine",
+          "title": "Core Vaccination Shield",
+          "category": "preventive",
+          "amount_myr": 90,
+          "amount_usd": 20.25,
+          "rationale": "Unvaccinated or status unknown; boosts shelter safety and adopter confidence.",
+          "priority": "high"
+        },
+        {
+          "pack_id": "deworm",
+          "title": "Deworming & Parasite Care",
+          "category": "preventive",
+          "amount_myr": 40,
+          "amount_usd": 9.0,
+          "rationale": "Low-ticket RM 20 impulse pack ideal for first-time micro-sponsors.",
+          "priority": "standard"
+        },
+        {
+          "pack_id": "food_7d",
+          "title": "7-Day Nutritious Meals Pack",
+          "category": "food",
+          "amount_myr": 56,
+          "amount_usd": 12.6,
+          "rationale": "Covers 7 days of daily feeding (~RM 8.0/day for 2 cats).",
+          "priority": "standard"
+        },
+        {
+          "pack_id": "food_horizon",
+          "title": "30-Day Long-Stay Care Guardian",
+          "category": "food",
+          "amount_myr": 240,
+          "amount_usd": 54.0,
+          "rationale": "ML model estimates 71.8% risk of >100-day stay (~101 expected days).",
+          "priority": "high"
+        }
+      ],
+      "payout_split": {
+        "shelter_or_rescuer_pct": 92.0,
+        "petfinder_platform_sustainability_pct": 5.0,
+        "payment_gateway_fee_pct": 3.0,
+        "mode": "SANDBOX_SIMULATED"
+      }
+    },
+    "raised_myr": 213
+  }
+]

@@ -1,0 +1,10 @@
+data/
+.env
+.env.*
+*.key
+__pycache__/
+*.pyc
+.pytest_cache/
+GetCompetition.json
+ListPages.json
+page_*.md
