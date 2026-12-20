@@ -8,3 +8,7 @@ __pycache__/
 GetCompetition.json
 ListPages.json
 page_*.md
+demo-video.mp4
+*.mp4
+video_work/
+kaggle_kernel/

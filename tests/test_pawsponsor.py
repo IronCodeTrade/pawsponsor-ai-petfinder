@@ -85,7 +85,10 @@ def test_featured_gallery_and_sandbox_checkout():
     g = client.get("/api/featured-pets")
     assert g.status_code == 200
     pets = g.json()["pets"]
-    assert len(pets) >= 6
+    assert len(pets) == 12
+    for p in pets:
+        assert p.get("is_synthetic_demo") is True
+        assert str(p.get("PetID", "")).startswith("SYNTH-")
 
     first = pets[0]
     pack = first["care_plan"]["packs"][0]
