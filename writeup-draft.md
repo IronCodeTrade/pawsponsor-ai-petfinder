@@ -87,4 +87,7 @@ At base-case assumptions, technology overhead is **0.79% of funds raised (126.2x
 All code is released under the **MIT License** and documentation under **CC BY 4.0**, ready for PetFinder.my and rescue organizations worldwide.
 
 
-**Source code (MIT):** https://github.com/IronCodeTrade/pawsponsor-ai-petfinder
+- **Zero competition data redistribution:** The public GitHub repository ships 12 explicitly labeled synthetic demo profiles (`SYNTH-001`–`SYNTH-012`, `is_synthetic_demo: true`) scored by the exported model—no raw Kaggle competition rows or descriptions are redistributed.
+
+**Source code (MIT):** https://github.com/IronCodeTrade/pawsponsor-ai-petfinder  
+**Public Kaggle Notebook (CPU, Offline Reproducible):** https://www.kaggle.com/code/krzysztofmichalakbiz/pawsponsor-ai-petfinder-my-ai-fur-good

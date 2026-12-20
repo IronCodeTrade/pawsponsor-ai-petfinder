@@ -198,7 +198,7 @@ async function loadGallery() {
       '<p style="font-size:13px;color:#334155;">' + p.Description.slice(0, 140) + '...</p>' +
       '<div class="bar-bg"><div class="bar-fill" style="width:' + pct + '%"></div></div>' +
       '<div style="font-size:12px;display:flex;justify-content:space-between;"><span>Raised: <strong>RM ' + p.raised_myr + '</strong></span><span>Goal: RM ' + cp.recommended_goal_myr + '</span></div>' +
-      '<button class="btn btn-sm" onclick="quickDonate('' + p.PetID + '','' + top.pack_id + '',' + top.amount_myr + ')">Sandbox Sponsor: ' + top.title + ' (RM ' + top.amount_myr + ')</button></div>';
+      '<button class="btn btn-sm" onclick="quickDonate(\'' + p.PetID + '\',\'' + top.pack_id + '\',' + top.amount_myr + ')">Sandbox Sponsor: ' + top.title + ' (RM ' + top.amount_myr + ')</button></div>';
   }).join('');
 }
 async function quickDonate(petId, packId, amt) {
